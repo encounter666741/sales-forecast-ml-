@@ -1,0 +1,29 @@
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# Python缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 模型与数据产物
+*.pkl
+*.xlsx
+future_week_prediction.xlsx
+sales_model*.pkl
+encoders.pkl
+selected_features.pkl
+cv_plots/
+
+# 日志
+*.log
